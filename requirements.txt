@@ -1,0 +1,38 @@
+# Core data processing
+xarray>=2024.1.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# NetCDF file handling
+netcdf4>=1.6.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Database connectivity
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# Vector database
+chromadb>=1.0.0
+
+# Google AI API
+google-generativeai>=0.3.0
+
+# Web framework and UI
+streamlit>=1.28.0
+plotly>=5.15.0
+altair>=5.0.0
+
+# MCP server dependencies
+mcp>=1.0.0
+fastapi>=0.100.0
+uvicorn>=0.23.0
+websockets>=11.0.0
+
+# Development and testing
+pytest>=7.0.0
+jupyter>=1.0.0
+
+# Optional dependencies for advanced vector search (large download, takes time to install)
+# sentence_transformers>=2.0.0
